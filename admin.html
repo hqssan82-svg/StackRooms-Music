@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="topbar-container"></div>
+    <div id="main-admin-div">
+        <div id="password-div">
+            <input type="password" id="password-input" placeholder="Enter The Password">
+            <button id="password-button">Enter</button>
+        </div>
+        <div id="content-card-div" class="locked">
+            <div id="type-content-div">
+                <h1 class="content-labels">Song Name :</h1>
+                <h1 class="content-labels">Song Url :</h1>
+            </div>
+            <div id="type-content-div">
+                <input type="text" id="song-name-input" class="content-inputs" disabled> <br>
+                <input type="text" id="song-url-input" class="content-inputs" disabled>
+            </div>
+            <div id="content-button-div">
+                <button id="content-button" disabled>Confirm</button>
+            </div>
+        </div>
+        <h1 id="name-heading">Ezio Auditore Thanks YOU</h1>
+    </div>
+    <div id="bottom-div">
+        <div id="currently-playing-div">
+            <h1 id="currently-playing">Currently Playing: <span id="current-song-name"></span></h1>
+        </div>
+        <div id="progress-div">
+            <input type="range" id="progress-bar" value="0" min="0" max="1" step="0.01">
+        </div>
+        <div id="control-buttons-div">
+            <input type="range" id="volume-bar" value="1" min="0" max="1" step="0.01">
+            <button class="bottom-buttons" id="pause-button"></button>
+            <button class="bottom-buttons" id="loop-button"></button>
+        </div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>

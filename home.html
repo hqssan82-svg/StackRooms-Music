@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="prefetch" href="view-all-songs.html">
+</head>
+<body>
+    <div id="topbar-container"></div>
+    <div>
+        <span id="question-heading"><h1 id="name-heading"><span id="name-span">Ezio</span> Sincerely <span id="name-span">Welcomes </span>YOU</h1></span>
+    </div>
+    <div id="display-div">
+        <div id="songs-music-div" class="music-div"></div>
+        <div id="view-all-div">
+            <button class="view-all-button" id="view-all-songs-button">View All</button>
+        </div>
+    </div>
+    <div id="display-div">
+        <div id="playlist-music-div" class="music-div">
+            <h1 id="playlists-heading">Playlists</h1>
+            <div id="playlists-div">
+                <div id="not-available-playlists">
+                    <h1 id="not-available-text">Playlists not available yet</h1>
+                </div>
+            </div>
+        </div>
+        <div id="view-all-div">
+            <button class="view-all-button" id="playlist-view-all-button">View All</button>
+        </div>
+    </div>
+    <div id="bottom-div">
+        <div id="currently-playing-div">
+            <h1 id="currently-playing">Currently Playing: <span id="current-song-name"></span></h1>
+        </div>
+        <div id="progress-div">
+            <input type="range" id="progress-bar" value="0" min="0" max="1" step="0.01">
+        </div>
+        <div id="control-buttons-div">
+            <input type="range" id="volume-bar" value="1" min="0" max="1" step="0.01">
+            <button class="bottom-buttons" id="pause-button"></button>
+            <button class="bottom-buttons" id="loop-button"></button>
+        </div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>

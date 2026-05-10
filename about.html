@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="topbar-container"></div>
+    <div id="about-div">
+        <div id="text-div">
+            <h1 id="about-highlight">Why This ?</h1>
+            <p id="about-paragraph">This is a Project done by Ezio Auditore to make sure you have no need to buy a spotify subscription <br>
+            although it is a small project made by a random guy in his room so that is why we will not <br>
+             have all the songs you need but you are able to request songs to add just by DM'ing <br>
+            me on discord. I have tried to make this website as lightweight but as aesthetically promising <br>
+            as possible so you can game without the songs taking all your memory (btw I am not earning even a single <br>
+            cent if you use this but I would appreciate if you do use it ) What we do have to offer is limited right now since <br>
+            I am too busy to add playlists but if you use it as much as I think you all will do and give me <br> some feedback I will try 
+            to add playlists to this website as soon as possible and you will be able to make playlists <br>
+            (That everyone can see) with the existing songs</p>
+        </div>
+        <div id="text-div">
+            <h1 id="about-highlight">Controls</h1>
+            <p id="about-paragraph">This website uses hotkeys such as <b>SPACE to toggle pause/play</b> and <b>L to toggle Loop</b> <br>
+            it also has a special feature that continues from when you left and Exactly where you left <br>
+            the volume the time the song etc (It loads the song but the song will be paused)</p>
+        </div>
+        <div id="text-div">
+            <h1 id="about-highlight">Request Songs</h1>
+            <p id="about-paragraph">I would appreciate if you requested me to add songs on discord even <br>
+            though I will keep adding songs but it will be impossible for me to know your preferance. <br>
+            I could have given you the access to add songs but then other people will also use this and <br>
+            we will end up with things like duplicate songs, random sound effects and trolling. </p>
+        </div>
+        <div id="text-div">
+            <h1 id="about-highlight">Contact Me</h1>
+            <p id="about-paragraph">Contact me : <br>
+            <b>Instagram :</b> <a href="https://www.instagram.com/ezio_auditore6789/" id="anchors" target="_blank">Ezio Auditore <br></a>
+            <b>Discord   :</b> <a href="https://discord.com/users/1332377219917418599" id="anchors" target="_blank">Ezio Auditore</a></p>
+        </div>
+    </div>
+
+    <div id="bottom-div">
+        <div id="currently-playing-div">
+            <h1 id="currently-playing">Currently Playing: <span id="current-song-name"></span></h1>
+        </div>
+        <div id="progress-div">
+            <input type="range" id="progress-bar" value="0" min="0" max="1" step="0.01">
+        </div>
+        <div id="control-buttons-div">
+            <input type="range" id="volume-bar" value="1" min="0" max="1" step="0.01">
+            <button class="bottom-buttons" id="pause-button"></button>
+            <button class="bottom-buttons" id="loop-button"></button>
+        </div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View all Songs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="prefetch" href="home.html">
+</head>
+<body>
+    <div id="view-all-body-div">
+        <div id="search-div">
+            <input type="text" id="search-bar" placeholder="Search for Songs using Name">
+        </div>
+        <div id="go-back-div">
+            <button id="go-back-button">&lt;--Go Back</button>
+        </div>
+
+        <div id="view-all-songs-div">
+        </div>
+        <div id="bottom-div">
+        <div id="currently-playing-div">
+            <h1 id="currently-playing">Currently Playing: <span id="current-song-name"></span></h1>
+        </div>
+        <div id="progress-div">
+            <input type="range" id="progress-bar" value="0" min="0" max="1" step="0.01">
+        </div>
+        <div id="control-buttons-div">
+            <input type="range" id="volume-bar" value="1" min="0" max="1" step="0.01">
+            <button class="bottom-buttons" id="pause-button"></button>
+            <button class="bottom-buttons" id="loop-button"></button>
+        </div>
+    </div>
+    </div>
+    <script src="index.js" type="module"></script>
+</body>
+</html>
